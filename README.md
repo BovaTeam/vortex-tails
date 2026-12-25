@@ -18,3 +18,9 @@ A free, very gory monkey tag game for VR, PC and Android.
 The Quest app is for Quest 2, Pro, 3 and 3S. Your headset needs Developer Mode turned on to install it.
 
 Lots of cartoon blood. Not for little kids.
+
+## Credits
+
+Monkey model: ["Decent Gorilla Tag Fan Game Playermodel"](https://sketchfab.com/3d-models/decent-gorilla-tag-fan-game-playermodel-d31e3451c2134a13a53f1c0b288e1a81) by gtagisfunfrfr, [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/). Changed: refitted to a new skeleton, new face, moving tail, new colours and gore.
+
+Made with the Godot Engine. Not made by or connected to Gorilla Tag.

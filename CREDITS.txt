@@ -1,0 +1,10 @@
+VORTEX TAILS: BLOOD MOON - CREDITS
+
+Monkey body, arms, tail and fur:
+  "Decent Gorilla Tag Fan Game Playermodel" by gtagisfunfrfr
+  https://sketchfab.com/3d-models/decent-gorilla-tag-fan-game-playermodel-d31e3451c2134a13a53f1c0b288e1a81
+  License: CC BY 4.0  http://creativecommons.org/licenses/by/4.0/
+  Changes: resized and refitted to a new skeleton, new face, moving tail, colours and gore added.
+
+Made with the Godot Engine (godotengine.org).
+Not made by, or connected to, Another Axiom or Gorilla Tag.
