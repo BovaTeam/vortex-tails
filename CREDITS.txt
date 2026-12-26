@@ -6,5 +6,11 @@ Monkey body, arms, tail and fur:
   License: CC BY 4.0  http://creativecommons.org/licenses/by/4.0/
   Changes: resized and refitted to a new skeleton, new face, moving tail, colours and gore added.
 
+The building (map):
+  "Interior Map Videogame 0" by Claus the Modeler (https://sketchfab.com/johnyxtr)
+  https://sketchfab.com/3d-models/interior-map-videogame-0-ab63b8df175545beb599a370c97308e1
+  License: CC BY 4.0  http://creativecommons.org/licenses/by/4.0/
+  Changes: new lighting, one doorway boarded up, blood, props, safe zone and game mode area added.
+
 Made with the Godot Engine (godotengine.org).
 Not made by, or connected to, Another Axiom or Gorilla Tag.
