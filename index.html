@@ -63,18 +63,18 @@ nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{color:var(
 </style>
 <section class="band" id="modes"><div class="in"><h2>Six ways to play</h2><p>You're locked in a huge abandoned building. Everyone starts in the main hall, and the safe zone is right under the hole in the ceiling.</p>
 <ul class="modes">
-<li><h3 style="color:#ff8a4a">Be the Monster</h3><p>You're the monster. Sniff out all 8 monkeys and eat them before 3 minutes run out.</p></li>
+<li><h3 style="color:#ff8a4a">Be the Monster</h3><p>You're the monster. Hunt down all 8 monkeys, grab them and rip them apart before 3 minutes run out.</p></li>
 <li><h3 style="color:#ff5a48">Blood Moon</h3><p>One monster. Every bite makes another. Stay alive for 3 minutes.</p></li>
 <li><h3 style="color:#c98bff">Survival</h3><p>Three lives and endless waves. Fight back with bones, or your own arm.</p></li>
 <li><h3 style="color:#ffc13d">Spark Tag</h3><p>Dodge the Spark. If you get it, slap someone. Least time holding it wins.</p></li>
-<li><h3 style="color:#62acff">Sandbox</h3><p>You're a giant. The other monkeys aren't. Grab one by the head and pull.</p></li>
+<li><h3 style="color:#62acff">Sandbox</h3><p>You're a giant. The other monkeys aren't. Pull off heads and arms, or grab one with both hands and rip it in half.</p></li>
 <li><h3 style="color:#5fdc8a">Free Roam</h3><p>No monsters. Just explore all six floors, the stairs and the vents.</p></li>
 </ul>
 <div class="shots">
 <figure><img src="img/hunt.jpg" alt="Two scared monkeys cornered by the player, with 2:44 left on the clock" loading="lazy"><figcaption>Be the Monster: two monkeys cornered</figcaption></figure>
 <figure><img src="img/zone.jpg" alt="Looking down through a hole in the floor at the glowing green safe zone" loading="lazy"><figcaption>The safe zone, seen from the floor above</figcaption></figure>
 <figure><img src="img/hall.jpg" alt="A long corridor lit by a red emergency light" loading="lazy"><figcaption>One of the red corridors</figcaption></figure>
-<figure><img src="img/sandbox.jpg" alt="A giant's hands reaching toward a small orange monkey" loading="lazy"><figcaption>Sandbox on a phone</figcaption></figure>
+<figure><img src="img/sandbox.jpg" alt="A giant monkey ripping a small orange monkey in half" loading="lazy"><figcaption>Sandbox: ripped in half</figcaption></figure>
 <figure><img src="img/phone.jpg" alt="A phone held up in the game showing a monkey's selfie" loading="lazy"><figcaption>The selfie phone takes photos and records video</figcaption></figure>
 <figure><img src="img/computer.jpg" alt="A computer made of bone and meat listing servers" loading="lazy"><figcaption>Join servers on the bone computer</figcaption></figure>
 <figure><img src="img/online.jpg" alt="Another player's brown monkey in the lobby" loading="lazy"><figcaption>Meeting another player online</figcaption></figure>
@@ -90,14 +90,14 @@ footer{background:var(--deep);color:var(--soft)}
 <table><thead><tr><th>Move</th><th>VR</th><th>PC</th><th>Phone</th></tr></thead><tbody id="keys"></tbody></table></div></section>
 <section class="band" id="online"><div class="in"><h2>Play online with up to 6 people</h2>
 <ol><li>Go to the bone computer, to the right of where you start.</li><li>Type a friend's 4-digit code, or push <b>ONLINE</b> to see public servers.</li><li>To start your own, push <b>HOST PUBLIC</b> or <b>HOST PRIVATE</b> and share the code on the screen.</li></ol>
-<p>There's no chat, and everyone gets a made-up name. Servers run on free public relays, so they may sometimes be down.</p></div></section>
+<p><b>Voice chat:</b> on a private server you can talk to your friends. Your mic is off until you turn it on, and you can mute anyone. Public servers have no chat. Everyone gets a made-up name. Servers run on free public relays, so they may sometimes be down.</p></div></section>
 <footer class="band"><div class="in"><p>Vortex Tails is an early version, so expect bugs. It doesn't update itself: come back here for new versions.</p><p>Monkey model: <a href="https://sketchfab.com/3d-models/decent-gorilla-tag-fan-game-playermodel-d31e3451c2134a13a53f1c0b288e1a81">Decent Gorilla Tag Fan Game Playermodel</a> by gtagisfunfrfr, <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with a new face, a moving tail, new colours and gore. Map: <a href="https://sketchfab.com/3d-models/interior-map-videogame-0-ab63b8df175545beb599a370c97308e1">Interior Map Videogame 0</a> by <a href="https://sketchfab.com/johnyxtr">Claus the Modeler</a>, <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with new lighting, blood and props. This game isn't made by or connected to Gorilla Tag.</p><p>Made with the Godot Engine and help from Claude.</p></div></footer>
 <script>
 {
 // Where each download lives. Leave a link empty and its button says "Coming soon".
 const LINKS={quest:"downloads/VortexTails_Quest.apk",pc:"downloads/VortexTails.zip",phone:"downloads/VortexTails.apk"};
 for(const a of document.querySelectorAll('[data-dl]')){const u=LINKS[a.dataset.dl];if(u){a.href=u;if(!/^https/.test(u))a.download=''}else{a.textContent='Download coming soon';a.setAttribute('aria-disabled','true')}}
-const K=[["Move","Push off the ground with your hands","WASD","Left thumbstick"],["Jump or climb","Push down fast with both hands","Space, or hold it against a wall","JUMP"],["Grab and throw","Grip, then let go","Hold left mouse, then let go","GRAB, then THROW"],["Rip your arm off","Grip your other arm and pull","Q","RIP ARM"],["Roar","Both fists up and grip","G","ROAR"],["Selfie phone","Hold Y","Hold F","Hold PHONE"],["Record video","Phone up, hold left trigger","B","REC"]];
+const K=[["Move","Push off the ground with your hands","WASD","Left thumbstick"],["Jump or climb","Push down fast with both hands","Space, or hold it against a wall","JUMP"],["Grab and throw","Grip, then let go","Hold left mouse, then let go","GRAB, then THROW"],["Rip your arm off","Grip your other arm and pull","Q","RIP ARM"],["Pull off a head or arm","Grip it and pull","Aim at it, hold left mouse","Aim at it, GRAB"],["Rip in half","Grip the body with both hands, pull apart","Grab the body, then Q","GRAB the body, then RIP IN HALF"],["Roar","Both fists up and grip","G","ROAR"],["Selfie phone","Hold Y","Hold F","Hold PHONE"],["Record video","Phone up, hold left trigger","B","REC"],["Mic (private servers)","Phone up, push X","K","MIC"]];
 document.getElementById('keys').innerHTML=K.map(r=>`<tr><th scope="row">${r[0]}</th><td data-l="VR">${r[1]}</td><td data-l="PC">${r[2]}</td><td data-l="Phone">${r[3]}</td></tr>`).join('');
 }
 </script></body></html>
